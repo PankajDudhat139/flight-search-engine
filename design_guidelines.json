@@ -1,0 +1,157 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "AeroFlow",
+      "archetype": "Swiss & High-Contrast",
+      "tone": "Professional, Minimal, Trustworthy, Efficient",
+      "theme_strategy": "Light Mode (Primary)",
+      "principles": [
+        "Fusion over Imitation: Mix Swiss precision with travel wanderlust.",
+        "Emotion First: Calm confidence. No clutter.",
+        "Content is King: Flight data is the hero. Legibility is paramount.",
+        "Negative Space: Use whitespace to separate complex data.",
+        "Contrast: High contrast for readability, subtle borders for structure."
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "DM Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "import_url": "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;600;800&display=swap",
+      "rules": [
+        "Headings (H1-H3): Use 'Outfit'. Weight: 600 or 800. Tracking: tight (-0.02em).",
+        "Body Text: Use 'DM Sans'. Weight: 400. Leading: relaxed.",
+        "Data/Numbers: Use 'JetBrains Mono' for prices and flight codes to ensure tabular alignment.",
+        "Labels/Overlines: Uppercase, tracking-wide (0.1em), text-xs, font-bold."
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": "#FFFFFF",
+        "foreground": "#0F172A",
+        "card": "#FFFFFF",
+        "card_foreground": "#0F172A",
+        "popover": "#FFFFFF",
+        "popover_foreground": "#0F172A",
+        "primary": "#0F172A",
+        "primary_foreground": "#F8FAFC",
+        "secondary": "#F1F5F9",
+        "secondary_foreground": "#0F172A",
+        "muted": "#F8FAFC",
+        "muted_foreground": "#64748B",
+        "accent": "#EFF6FF",
+        "accent_foreground": "#2563EB",
+        "destructive": "#EF4444",
+        "destructive_foreground": "#F8FAFC",
+        "border": "#E2E8F0",
+        "input": "#E2E8F0",
+        "ring": "#0F172A"
+      },
+      "usage": {
+        "primary_action": "bg-primary text-primary-foreground hover:bg-primary/90",
+        "secondary_action": "bg-white border border-input hover:bg-accent hover:text-accent-foreground",
+        "subtle_background": "bg-slate-50",
+        "success": "text-emerald-600",
+        "warning": "text-amber-600",
+        "error": "text-red-600"
+      }
+    },
+    "spacing": {
+      "scale": "Tailwind Default",
+      "container_padding": "p-6 md:p-12 lg:p-16",
+      "section_gap": "gap-12 md:gap-24",
+      "component_gap": "gap-4 md:gap-6"
+    },
+    "layout": {
+      "grid_system": "Bento Grid (Mode A for Marketing, Mode B for Results)",
+      "max_width": "max-w-7xl mx-auto",
+      "border_radius": {
+        "default": "rounded-xl",
+        "button": "rounded-full",
+        "card": "rounded-xl"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": {
+        "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+        "dropdown": "shadow-xl border border-border/50",
+        "floating": "shadow-2xl"
+      },
+      "borders": "1px solid #E2E8F0",
+      "glassmorphism": "bg-white/80 backdrop-blur-md border-b border-white/20",
+      "gradients": "None for backgrounds. Subtle linear gradients allowed for active states or illustrations only."
+    },
+    "motion": {
+      "transitions": "transition-all duration-200 ease-out",
+      "hover_effects": "transform hover:-translate-y-1",
+      "entrance": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+      "list_stagger": "stagger-children"
+    },
+    "accessibility": {
+      "contrast": "Ensure 4.5:1 for normal text. Use Slate-900 for body text on white.",
+      "focus_states": "focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary",
+      "aria_labels": "Mandatory for all icon-only buttons."
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.pexels.com/photos/127905/pexels-photo-127905.jpeg",
+        "description": "Airplane window view with clouds",
+        "usage": "Hero section background with overlay"
+      },
+      {
+        "category": "airport_interior",
+        "url": "https://images.pexels.com/photos/4064151/pexels-photo-4064151.jpeg",
+        "description": "Modern minimalist airport terminal",
+        "usage": "About or Features section"
+      },
+      {
+        "category": "destination_paris",
+        "url": "https://images.pexels.com/photos/33894270/pexels-photo-33894270.jpeg",
+        "description": "Eiffel Tower Paris",
+        "usage": "Popular destinations card"
+      }
+    ],
+    "icons": "lucide-react"
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-6 text-base font-medium shadow-lg hover:shadow-xl transition-all",
+      "secondary": "rounded-full px-6 py-4 text-sm font-medium border border-slate-200 hover:border-slate-900 transition-colors"
+    },
+    "cards": {
+      "flight_result": "bg-white border border-slate-100 rounded-2xl p-6 hover:border-slate-300 transition-colors group relative overflow-hidden",
+      "filter_panel": "bg-slate-50/50 border border-slate-200 rounded-xl p-6 sticky top-24"
+    },
+    "inputs": {
+      "search": "h-14 rounded-xl border-slate-200 bg-white px-4 text-lg focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm"
+    },
+    "charts": {
+      "library": "recharts",
+      "style": "Minimalist line chart. Stroke width 2px. Dot radius 4px (active only). Gradient fill opacity 0.1."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'recharts' and 'framer-motion' immediately.",
+    "2. FONTS: Add the Google Fonts import to index.css.",
+    "3. TAILWIND: Update tailwind.config.js with the specific font families (Outfit, DM Sans, JetBrains Mono).",
+    "4. LAYOUT: Build the Search Page with a 'Hero Overlay' style. The search box should float over the cloud image.",
+    "5. RESULTS: Use a 2-column layout (Filters Left, Results Right) for Desktop. Stack for Mobile.",
+    "6. PRICE GRAPH: Implement a Recharts AreaChart. It must be responsive. Use a monochromatic blue gradient.",
+    "7. FLIGHT CARD: Design a 'Ticket' style card. Left side: Times/Route. Right side: Price/Book Button. Use dashed lines for separation.",
+    "8. TESTING: Add data-testid to the Search Button ('search-flights-btn'), Filter Inputs, and Book Buttons.",
+    "9. MOCK DATA: Create a robust mock data generator for flights since we might not have a real API key yet. Ensure it generates realistic prices and times."
+  ],
+  "universal_guidelines": [
+    "Avoid generic 'AI slop' designs. No default blue buttons.",
+    "Use 2-3x more spacing than typical.",
+    "Micro-interactions are mandatory (hover, focus, active).",
+    "Dark colors look good when used independently without gradients.",
+    "Do not center align the app container.",
+    "Use 'sonner' for toasts."
+  ]
+}
